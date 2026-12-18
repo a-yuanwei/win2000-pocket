@@ -57,7 +57,7 @@ Win2000VM 把一台精简配置的 Windows 2000（简体中文版）虚拟机完
 
 ### 功能亮点
 
-- **悬浮菜单**：iOS 风格分段面板（常用 / 控制 / 系统），可拖动、可收起、可持久化位置
+- **悬浮菜单**：ColorOS 风格分段面板（常用 / 控制 / 系统），可拖动、可收起、可持久化位置
 - **三键盘入口，互斥不打架**：应用内自绘 QWERTY 键盘、系统输入法（悬浮态不挤压画面）、
   点 guest 输入框自动唤起系统输入法；开启其一自动收起其他
 - **中文输入**：系统输入法直打中文（UTF-32 → X11 keysym 编码转发）
@@ -200,7 +200,7 @@ VM instantly**; low-RAM devices (`isLowRamDevice`) are locked to Compatibility a
 
 ### Highlights
 
-- **Floating dock**: iOS-style segmented panel (Frequent / Control / System), draggable,
+- **Floating dock**: ColorOS-style segmented panel (Frequent / Control / System), draggable,
   collapsible, position persisted
 - **Three exclusive keyboard entries**: on-screen QWERTY, floating system IME (no layout
   squeeze), or auto-raise IME by tapping a guest input box — opening one closes the others
