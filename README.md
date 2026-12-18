@@ -1,13 +1,12 @@
-# 掌上 Win2000 — Win2000VM / Windows 2000 in your pocket
+# 掌上 Win2000
 
 <div align="center">
 
-**一个 APK，装下完整的 Windows 2000。 / Windows 2000 in a single APK.**
+**一个 APK，装下完整的 Windows 2000。**
 
 无需联网 · 无需电脑 · 无需 Root · 开箱即用
-No network · No PC · No root · Ready out of the box
 
-`minSdk 26` · `targetSdk 28` · `arm64-v8a` · 内置 QEMU i386 + 中文 Win2000 镜像 / QEMU i386 + Chinese Win2000 image
+`minSdk 26` · `targetSdk 28` · `arm64-v8a` · 内置 QEMU i386 + 中文 Win2000 镜像
 
 [简体中文](#简体中文) | [English](#english)
 
@@ -15,9 +14,7 @@ No network · No PC · No root · Ready out of the box
 
 ---
 
-<!-- ------------------------------ 简体中文 ------------------------------ -->
-
-## 简体中文
+<!-- 简体中文 -->
 
 Win2000VM 把一台精简配置的 Windows 2000（简体中文版）虚拟机完整打包进单个安卓应用：
 首次启动自动释放运行库与磁盘镜像，之后即可在手机上直接启动 QEMU、通过内置 RFB 客户端
