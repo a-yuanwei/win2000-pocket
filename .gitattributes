@@ -1,0 +1,3 @@
+*.zst binary
+*.so binary
+*.qcow2 binary
